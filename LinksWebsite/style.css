@@ -1,0 +1,9 @@
+a{
+    color:greenyellow;
+    text-decoration: none;
+}
+
+a:hover{
+    color:hotpink;
+    text-decoration:overline;
+}
